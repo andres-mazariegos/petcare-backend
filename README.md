@@ -2,6 +2,12 @@
 
 Sistema de gestión veterinaria - Microservicios con Node.js, TypeScript, PostgreSQL y Docker.
 
+## Mi participación
+Proyecto en equipo de la UP Chiapas (enero–abril 2026). Mi rol principal fue frontend,
+pero también apoyé en partes del backend para conectarlo con las vistas.
+Hecho con Node.js, Express, PostgreSQL y Docker.
+Nota: el código lo subió un compañero al repositorio del equipo.
+
 ## 📋 Tabla de Contenidos
 
 - [Stack Tecnológico](#stack-tecnológico)
@@ -612,10 +618,9 @@ node -v  # Debe ser 20+
 ## 📞 Contacto
 
 **Equipo de Desarrollo:**
-- GitHub: [JORED666/PetCare-Backend](https://github.com/JORED666/PetCare-Backend)
-- GitHub: [KarolinaTrujillo/PetCare-Backend](https://github.com/JORED666/PetCare-Backend)
-- GitHub: [iAndresML/PetCare-Backend](https://github.com/JORED666/PetCare-Backend)
-
+- GitHub: [JORED666](https://github.com/JORED666)
+- GitHub: [KarolinaTrujillo](https://github.com/KarolinaTrujillo)
+- GitHub: [andres-mazariegos](https://github.com/andres-mazariegos)
 ---
 
 ## 📝 Licencia
